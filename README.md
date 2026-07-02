@@ -15,8 +15,8 @@ Versión recortada de [cinema-app](https://github.com/KarmasRoadmap/cinema-app) 
 docker compose up --build
 ```
 
-- Frontend: http://localhost:5173
-- API: http://localhost:8000/api/movies/
+- Frontend: http://localhost:5174
+- API: http://localhost:8001/api/movies/
 
 ## Endpoints
 
